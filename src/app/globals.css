@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+:root {
+  --primary: #43bfc7;
+}
+
 /**
  * @theme
  * Defines or overrides Tailwind CSS design tokens.
@@ -34,6 +38,7 @@
    * Example usage: `big-screen:bg-blue-500`
    */
   --breakpoint-big-screen: 1600px;
+  --color-primary: var(--primary);
 }
 
 /**
